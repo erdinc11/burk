@@ -6,3 +6,5 @@ assets/ klasöründeki özgün görseller, kodla üretilen sıvı metal ve su
 efektleri ile statik sayfa bağlantıları bu sürüme aittir.
 Kullanılan kütüphaneler arasında React, OGL, Lenis ve GSAP bulunur.
 Bu dosya üçüncü taraf içerikleri için lisans veya kullanım izni vermez.
+
+Türkçe asistan kayıtları Fish Audio Elif sesiyle demo amaçlı üretilmiştir.

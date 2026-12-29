@@ -56,6 +56,32 @@
     const message = 'Talebinizi iletmek için açılan e-postayı gönderin. Henüz bir kayıt yapılmadı.'
     return fields.some(([key])=>['mode','date','phone'].includes(key)) && route!=='iletisim' ? {ok:false,message} : message
   }
+  // Fish Audio Elif demo. Each hex digit tracks 1/12 second of the recording.
+  Rush.playSample = (audio, onPlay, onEnd) => {
+    const envelope = "ffefeb3fffb5ed39ffcdd8f9fac2cab5000000ffaffcfa2ffefea94cdbbf80000fceceeffefecfdfb2eabdcf99c2befbacdfffef7696000000"
+    let active = true
+    const fail = () => {
+      if (active) onEnd("Ses oynatılamadı. Lütfen tekrar deneyin.")
+    }
+    audio.onplaying = () => { if (active) onPlay() }
+    audio.onended = () => { if (active) onEnd() }
+    audio.onerror = fail
+    audio.src = "site/demo.mp3"
+    audio.play().catch(fail)
+    return {
+      level() {
+        if (!active || audio.paused) return 0
+        return parseInt(envelope[Math.floor(12 * audio.currentTime)] || '0', 16) / 15
+      },
+      dispose() {
+        active = false
+        audio.onplaying = audio.onended = audio.onerror = null
+        audio.pause()
+        audio.removeAttribute('src')
+        audio.load()
+      }
+    }
+  }
   Rush.motion = makeMotion(React,load)
   function meetingDates(){
     const day = new Date(new Date().toLocaleDateString('en-CA',{timeZone:'Europe/Istanbul'})+'T12:00:00Z')

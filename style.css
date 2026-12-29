@@ -52,7 +52,10 @@
 @media (max-width:640px){:root{--hero-gutter:.75rem}
 }
 
-html{scrollbar-gutter:stable;scroll-behavior:smooth;height:100%}
+html{scrollbar-gutter:auto;scroll-behavior:smooth;height:100%}
+/* Keep the animated viewport full-bleed, including on classic scrollbars. */
+html:has([data-hero-panel]){scrollbar-width:none}
+html:has([data-hero-panel])::-webkit-scrollbar{width:0;height:0}
 html.lenis,html.lenis body{height:auto}
 .lenis.lenis-smooth{scroll-behavior:auto!important}
 .lenis.lenis-smooth [data-lenis-prevent]{overscroll-behavior:contain}
