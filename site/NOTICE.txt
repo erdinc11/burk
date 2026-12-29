@@ -1,0 +1,8 @@
+Rush Tech Agency
+Bu ön yüz Avencrea (https://avencrea.com/) sitesinin tarayıcıya sunulan
+bileşenleri, stilleri, işaretleri ve medya dosyalarından uyarlanmıştır.
+Örnek proje ve kampanyalar referans tasarımın parçalarıdır.
+assets/ klasöründeki özgün görseller, kodla üretilen sıvı metal ve su
+efektleri ile statik sayfa bağlantıları bu sürüme aittir.
+Kullanılan kütüphaneler arasında React, OGL, Lenis ve GSAP bulunur.
+Bu dosya üçüncü taraf içerikleri için lisans veya kullanım izni vermez.

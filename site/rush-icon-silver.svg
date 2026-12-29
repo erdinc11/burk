@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" fill="none" role="img" aria-label="Rush Tech Agency liquid — native gradients">
+<defs>
+  <path id="outline" d="M900 65 C782 178 647 308 528 425 C501 450 473 443 440 423 C410 403 390 397 371 400 C331 399 313 422 298 457 C245 593 159 806 100 934 C221 827 354 706 466 601 C497 573 535 565 565 583 C596 603 619 619 647 613 C683 609 703 583 716 548 C775 390 846 204 900 65Z"/>
+  <clipPath id="silhouette"><use href="#outline"/></clipPath>
+  <linearGradient id="body" x1="204" y1="858" x2="799" y2="197" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#cad0db"/><stop offset=".23" stop-color="#9299a5"/><stop offset=".46" stop-color="#acb2bd"/><stop offset=".62" stop-color="#a1a7b3"/><stop offset=".85" stop-color="#c4cad5"/><stop offset="1" stop-color="#f4f7fc"/></linearGradient>
+  <radialGradient id="left-reflection" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(242 665) rotate(-63) scale(350 34)"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="0.28" stop-color="#f9fbff" stop-opacity="0.98"/><stop offset="0.52" stop-color="#edf1f8" stop-opacity="0.78"/><stop offset="0.76" stop-color="#e8edf7" stop-opacity="0.28"/><stop offset="1" stop-color="#e4ebf7" stop-opacity="0"/></radialGradient>
+  <radialGradient id="right-reflection" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(705 273) rotate(-48) scale(330 38)"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="0.28" stop-color="#f9fbff" stop-opacity="0.98"/><stop offset="0.52" stop-color="#edf1f8" stop-opacity="0.78"/><stop offset="0.76" stop-color="#e8edf7" stop-opacity="0.28"/><stop offset="1" stop-color="#e4ebf7" stop-opacity="0"/></radialGradient>
+  <radialGradient id="left-shoulder" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(356 447) rotate(-57) scale(98 32)"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="0.28" stop-color="#f9fbff" stop-opacity="0.98"/><stop offset="0.52" stop-color="#edf1f8" stop-opacity="0.78"/><stop offset="0.76" stop-color="#e8edf7" stop-opacity="0.28"/><stop offset="1" stop-color="#e4ebf7" stop-opacity="0"/></radialGradient>
+  <radialGradient id="right-shoulder" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(650 612) rotate(-12) scale(91 48)"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="0.28" stop-color="#f9fbff" stop-opacity="0.98"/><stop offset="0.52" stop-color="#edf1f8" stop-opacity="0.78"/><stop offset="0.76" stop-color="#e8edf7" stop-opacity="0.28"/><stop offset="1" stop-color="#e4ebf7" stop-opacity="0"/></radialGradient>
+  <radialGradient id="waist-reflection" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(515 443) rotate(-9) scale(102 32)"><stop offset="0" stop-color="#ffffff" stop-opacity="0.66"/><stop offset=".3" stop-color="#f5f8ff" stop-opacity="0.54"/><stop offset=".6" stop-color="#e8edf7" stop-opacity="0.24"/><stop offset="1" stop-color="#e4ebf7" stop-opacity="0"/></radialGradient>
+  <radialGradient id="lower-reflection" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(306 753) rotate(-43) scale(260 29)"><stop offset="0" stop-color="#f9fbff" stop-opacity="0.94"/><stop offset=".35" stop-color="#f6f8ff" stop-opacity="0.78"/><stop offset=".68" stop-color="#e6edf9" stop-opacity="0.3"/><stop offset="1" stop-color="#e4ebf7" stop-opacity="0"/></radialGradient>
+  <radialGradient id="outer-reflection" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(785 354) rotate(-68.7) scale(277 21)"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset=".32" stop-color="#fbfcff" stop-opacity="0.98"/><stop offset=".7" stop-color="#e7edf8" stop-opacity="0.42"/><stop offset="1" stop-color="#e4ebf7" stop-opacity="0"/></radialGradient>
+  <radialGradient id="middle-shadow" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(506 517) rotate(21) scale(154 38)"><stop offset="0" stop-color="#717b8c" stop-opacity="0.5"/><stop offset=".4" stop-color="#778192" stop-opacity="0.26"/><stop offset="1" stop-color="#778192" stop-opacity="0"/></radialGradient>
+  <linearGradient id="rim" x1="129" y1="909" x2="868" y2="99" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/><stop offset=".23" stop-color="#f8faff"/><stop offset=".39" stop-color="#8e99aa"/><stop offset=".52" stop-color="#fff"/><stop offset=".69" stop-color="#a5afc0"/><stop offset=".88" stop-color="#fff"/><stop offset="1" stop-color="#fff"/></linearGradient>
+  <linearGradient id="crest" x1="364" y1="421" x2="591" y2="560" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity="0.65"/><stop offset=".4" stop-color="#f8fbff" stop-opacity="0.14"/><stop offset=".74" stop-color="#c4ccd9" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="0.5"/></linearGradient>
+</defs>
+<g id="liquid-icon" clip-path="url(#silhouette)">
+  <use href="#outline" fill="url(#body)"/>
+  <path d="M70 375H465V965H70Z" fill="url(#left-reflection)"/>
+  <path d="M442 30H940V510H442Z" fill="url(#right-reflection)"/>
+  <path d="M268 370H450V524H268Z" fill="url(#left-shoulder)"/>
+  <path d="M537 548H763V678H537Z" fill="url(#right-shoulder)"/>
+  <path d="M390 380H640V510H390Z" fill="url(#waist-reflection)"/>
+  <path d="M55 542H554V964H55Z" fill="url(#lower-reflection)"/>
+  <path d="M660 55H930V647H660Z" fill="url(#outer-reflection)"/>
+  <path d="M305 388H712V640H305Z" fill="url(#middle-shadow)"/>
+  <path d="M372 405 C419 406 432 454 490 453 C516 453 539 441 561 420 M449 615 C502 566 542 554 578 578 C607 598 629 613 656 603" fill="none" stroke="url(#crest)" stroke-width="2.1"/>
+  <use href="#outline" fill="none" stroke="url(#rim)" stroke-width="3.2"/>
+</g>
+</svg>
