@@ -1,0 +1,4 @@
+.DS_Store
+analysis/
+*.zip
+__pycache__/
